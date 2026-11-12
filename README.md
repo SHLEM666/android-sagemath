@@ -77,20 +77,33 @@ export SAGE_WORK_DIR="/sdcard/Download/Autosync/Jupyter"
 export SAGE_OPTIONS="--no-browser --NotebookApp.token='' --expose-app-in-browser"
 ```
 
-### Involuntary scrolling up in JupyterLab on mobile browsers
+## Known Issues
 
-Due to this [bug](https://github.com/jupyterlab/jupyterlab/issues/18279), it is almost impossible to work in [JupyterLab](https://github.com/jupyterlab/jupyterlab) in Chromium-based mobile browsers.
-Until this is fixed, you can downgrade JupyterLab to version `4.2.7` or earlier, which does not have this issue.
-```
-proot-distro login debiansage
-conda activate sage
-conda install jupyterlab=4.2.7
-```
+<details>
+  <summary><b>1. Involuntary scrolling up on mobile browsers</b> (Fixed in JupyterLab v4.6.5)</summary>
+  
+   Due to [this bug](https://github.com/jupyterlab/jupyterlab/issues/18279), it is almost impossible to work in JupyterLab in Chromium-based mobile browsers.
+   Until this is fixed, you can downgrade JupyterLab to version `4.2.7` or earlier, which does not have this issue.
+   ```
+   proot-distro login debiansage
+   conda activate sage
+   conda install jupyterlab=4.2.7
+   ```
+</details>
+
+<details>
+  <summary><b>2. The pop-up menu items are not available on devices with touchscreen</b></summary>
+
+  [#19124](https://github.com/jupyterlab/jupyterlab/issues/19124) When working in JupyterLab starting from version `4.6.0` on touchscreen devices, it is impossible to interact normally with pop-up menus.
+  it is expected to be fixed in version `4.7.0`, but for now it is recommended to use an earlier version of JupyterLab.
+  
+</details>
 
 ## See also
 
 - [PRoot-Distro](https://github.com/termux/proot-distro)
 - [Miniforge](https://github.com/conda-forge/miniforge)
+- [JupyterLab](https://github.com/jupyterlab/jupyterlab)
 
 ## Thanks to
 
