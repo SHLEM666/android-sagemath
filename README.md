@@ -95,7 +95,7 @@ export SAGE_OPTIONS="--no-browser --NotebookApp.token='' --expose-app-in-browser
   <summary><b>2. The pop-up menu items are not available on devices with touchscreen</b></summary>
 
   [#19124](https://github.com/jupyterlab/jupyterlab/issues/19124) When working in JupyterLab starting from version `4.6.0` on touchscreen devices, it is impossible to interact normally with pop-up menus.
-  it is expected to be fixed in version `4.7.0`, but for now it is recommended to use an earlier version of JupyterLab.
+  The fix is expected in version `4.7.0`, but for now it is recommended to use an earlier version of JupyterLab.
   
 </details>
 
