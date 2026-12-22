@@ -24,7 +24,7 @@ pkg install git
 git clone https://github.com/SHLEM666/android-sagemath.git
 cd android-sagemath
 cp config.sample config.env
-# edit config.env #
+# edit config.env (see Hints > Other startup parameters section below) #
 ./install.sh
 ```
 
@@ -63,7 +63,7 @@ termux-setup-storage
    proot-distro restore ~/storage/downloads/debiansage_backup.tar.gz
    ```
 
-### Other SageMath startup parameters
+### Other startup parameters
 
 Modify `config.env` file:
 ```
