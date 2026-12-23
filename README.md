@@ -19,9 +19,8 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/SHLEM666/android-sagemat
 ### Custom Install
 
 ```bash
-yes | pkg update
-yes | pkg upgrade
-yes | pkg install git
+pkg upgrade
+pkg install git
 git clone https://github.com/SHLEM666/android-sagemath.git
 cd android-sagemath
 cp config.sample config.env
