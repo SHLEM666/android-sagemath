@@ -1,11 +1,17 @@
 #!/data/data/com.termux/files/usr/bin/bash
 
+# options to handle configuration file conflicts
+# automatically without prompting
+DPKG_OPT=( \
+	-o Dpkg::Options::="--force-confdef" \
+	-o Dpkg::Options::="--force-confold" \
+)
+
 # upgrade installed packages
-yes | pkg update
-yes | pkg upgrade
+pkg upgrade -y "${DPKG_OPT[@]}"
 
 # install necessary packages
-yes | pkg install proot-distro expect
+pkg install proot-distro expect -y "${DPKG_OPT[@]}"
 
 # if config.env does not exist
 if [ ! -f "config.env" ]; then

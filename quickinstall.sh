@@ -1,10 +1,14 @@
 #!/data/data/com.termux/files/usr/bin/bash
 
-export REPO_URL=https://github.com/SHLEM666/android-sagemath.git
-export BRANCH=main
+REPO_URL=https://github.com/SHLEM666/android-sagemath.git
+BRANCH=main
+DPKG_OPT=( \
+	-o Dpkg::Options::="--force-confdef" \
+	-o Dpkg::Options::="--force-confold" \
+)
 
-yes | pkg update
-yes | pkg install git
+pkg upgrade -y "${DPKG_OPT[@]}"
+pkg install git -y "${DPKG_OPT[@]}"
 
 git clone "${REPO_URL}"
 cd android-sagemath
