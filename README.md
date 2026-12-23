@@ -19,8 +19,9 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/SHLEM666/android-sagemat
 ### Custom Install
 
 ```bash
-pkg update
-pkg install git
+yes | pkg update
+yes | pkg upgrade
+yes | pkg install git
 git clone https://github.com/SHLEM666/android-sagemath.git
 cd android-sagemath
 cp config.sample config.env
@@ -37,7 +38,7 @@ cd android-sagemath
 
 ## Hints
 
-> *Almost all the folder names and paths mentioned in this section are fictitious, and are provided as examples for clarity. Any resemblance to real folders and paths, existing or deleted, is purely coincidental.*
+> *Almost all the folder and path names mentioned in this section are fictitious, and are provided as examples for clarity. Any resemblance to real folders and paths, existing or deleted, is purely coincidental.*
 
 ### Access shared storage
 
