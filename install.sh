@@ -1,7 +1,10 @@
 #!/data/data/com.termux/files/usr/bin/bash
 
-# install necessary packages
+# upgrade installed packages
 yes | pkg update
+yes | pkg upgrade
+
+# install necessary packages
 yes | pkg install proot-distro expect
 
 # if config.env does not exist
